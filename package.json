@@ -1,0 +1,22 @@
+{
+  "name": "model-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shareable gallery of model test artifacts, deployed on Cloudflare Workers.",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/build.test.mjs",
+    "dev": "node scripts/build.mjs && wrangler dev",
+    "preview": "node scripts/build.mjs && wrangler dev",
+    "deploy": "node scripts/build.mjs && wrangler deploy",
+    "check": "node --test scripts/build.test.mjs && node scripts/build.mjs && wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

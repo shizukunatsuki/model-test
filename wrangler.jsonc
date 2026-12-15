@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "model-test",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./dist",
+    // Pretty canonical URLs: page.html -> /page, folder/index.html -> /folder/.
+    // Requests for the raw .html path redirect to the canonical URL automatically.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

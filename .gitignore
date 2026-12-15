@@ -19,3 +19,8 @@ Network Trash Folder
 Temporary Items
 .applesingle
 .apdisk
+
+# Deployment dependencies and build output
+node_modules/
+dist/
+.wrangler/
